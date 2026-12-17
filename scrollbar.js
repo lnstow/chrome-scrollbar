@@ -35,7 +35,7 @@
       top: 0;
       width: min(${THUMB_WIDTH}px, 100%);
       box-sizing: border-box;
-      background: rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.1);
       border: 1px solid black;
       pointer-events: auto;
       touch-action: none;
