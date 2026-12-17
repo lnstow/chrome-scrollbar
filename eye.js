@@ -1,8 +1,8 @@
 (() => {
   // Protect Eye daytime preset: multiply the tint and dimming in a single layer.
   const tint = [197, 184, 145];
-  const strength = 0.083;
-  const darkness = 0.148;
+  const strength = 0.18;
+  const darkness = 0.18;
   const rgb = tint.map(c => Math.round((255 + (c - 255) * strength) * (1 - darkness)));
 
   const shade = document.createElement('glance-eye-shade');
@@ -12,7 +12,7 @@
     position: fixed !important;
     inset: 0 !important;
     pointer-events: none !important;
-    z-index: 2147483645 !important;
+    z-index: 2147483640 !important;
     background: rgb(${rgb.join(',')}) !important;
     mix-blend-mode: multiply !important;
   `;

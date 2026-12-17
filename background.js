@@ -3,8 +3,8 @@ const features = {
   scrollbar: {
     key: 'transparentScrollbarBlockedDomains',
     defaults: [],
-    js: ['overlayscrollbars.browser.es6.min.js', 'content.js'],
-    css: ['overlayscrollbars.min.css', 'custom-scrollbar.css']
+    js: ['scrollbar.js'],
+    css: []
   },
   eye: {
     key: 'eyeBlockedDomains',
