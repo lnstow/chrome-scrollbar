@@ -3,8 +3,6 @@
 
 // https://github.com/KingSora/OverlayScrollbars
 
-const STORAGE_KEY = 'transparentScrollbarBlockedDomains';
-
 const TOGGLE_BUTTON_ID = 'tsb-toggle-handle-button';
 
 const config = {
@@ -54,20 +52,7 @@ const setupToggleButton = (instance) => {
   document.body.appendChild(toggleButton);
 };
 
-const shouldEnableOnHost = async (host) => {
-  return new Promise((resolve) => {
-    chrome.storage.local.get([STORAGE_KEY], (result) => {
-      const blocked = new Set(result[STORAGE_KEY] || []);
-      resolve(!blocked.has(host));
-    });
-  });
-};
-
-const initScrollbar = async () => {
-  const host = window.location.hostname;
-  const enabled = await shouldEnableOnHost(host);
-  if (!enabled) return;
-
+const initScrollbar = () => {
   const globalApi = window.OverlayScrollbarsGlobal;
   if (!globalApi || !globalApi.OverlayScrollbars) return;
 

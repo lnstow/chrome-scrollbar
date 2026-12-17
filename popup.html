@@ -1,27 +1,25 @@
 <!doctype html>
 <html lang="zh-CN">
-
 <head>
-  <meta charset="UTF-8">
-  <title>透明滚动条</title>
+  <meta charset="utf-8">
+  <title>Glance</title>
   <link rel="stylesheet" href="popup.css">
 </head>
-
 <body>
-  <div class="container">
-    <label class="toggle">
-      <input type="checkbox" id="toggleScrollbar">
-      <span class="slider"></span>
-      <span class="label-text">开启透明滚动条</span>
+  <header><strong>Glance</strong><span id="host"></span></header>
+  <main>
+    <label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M15 7v5"/></svg>
+      透明滚动条
+      <input id="scrollbar" type="checkbox" role="switch" disabled>
     </label>
-    <div id="domainInfo" class="domain"></div>
-    <div id="status" class="status"></div>
-    <div class="blocked-wrapper">
-      <div class="blocked-title">已禁用的域名</div>
-      <ul id="blockedList" class="blocked-list"></ul>
-    </div>
-  </div>
+    <label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+      护眼模式
+      <input id="eye" type="checkbox" role="switch" disabled>
+    </label>
+  </main>
+  <footer role="status">仅对本站生效，切换后刷新当前页</footer>
   <script src="popup.js"></script>
 </body>
-
 </html>
